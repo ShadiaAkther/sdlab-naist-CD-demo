@@ -22,6 +22,10 @@ export default function Home() {
            <th>日時</th>
          </tr>
          <tr>
+           <td>柏 祐太郎</td>
+           <td>2025/2/25</td>
+         </tr>
+         <tr>
            <td>Akther Shadia</td>
            <td>2026/12/25</td>
          </tr>
